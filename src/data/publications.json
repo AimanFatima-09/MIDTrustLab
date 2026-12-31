@@ -1,22 +1,262 @@
 [
   {
-    "id": "pub1",
-    "title": "Placeholder Publication 1",
-    "authors": ["Sadiq, M.", "Author, B."],
-    "venue": "International Conference on AI",
-    "year": 2025,
-    "tags": ["Trustworthy AI"],
-    "link": "#",
-    "featured": true
+    "id": "gca-odn",
+    "title": "GCA-ODN: A global context-aware dropout network for joint facial landmark detection and emotion recognition under occlusion",
+    "authors": [
+      "Muhammad Sadiq"
+    ],
+    "venue": "Neural Networks",
+    "year": 2027,
+    "tags": [
+      "Computer Vision",
+      "Facial Analysis"
+    ],
+    "link": "https://doi.org/10.1016/j.neunet.2026.109626",
+    "featured": false,
+    "note": "Published online 12 September 2026; January 2027 journal issue"
   },
   {
-    "id": "pub2",
-    "title": "Placeholder Publication 2",
-    "authors": ["Sadiq, M.", "Author, C."],
-    "venue": "Journal of Distributed Trust",
-    "year": 2024,
-    "tags": ["Blockchain"],
-    "link": "#",
-    "featured": false
+    "id": "tdfp-cids",
+    "title": "Transformer-Based Privacy-Preserving Federated Distillation for Collaborative Intrusion Detection in Heterogeneous Industrial CPS",
+    "authors": [
+      "Junwei Liang",
+      "Weipeng Huang",
+      "Muhammad Sadiq",
+      "Maode Ma"
+    ],
+    "venue": "IEEE Transactions on Industrial Informatics",
+    "year": 2026,
+    "tags": [
+      "Cybersecurity",
+      "Federated Learning"
+    ],
+    "link": "https://doi.org/10.1109/TII.2026.3709366",
+    "featured": false,
+    "note": "December 2026 journal issue"
+  },
+  {
+    "id": "mira-edca",
+    "title": "MIRA-EDCA: Multi-Indicator Responsive Adaptation of the Contention Window for Priority-Aware Safety Broadcasting in IEEE 802.11p Vehicular Networks",
+    "authors": [
+      "Amir Lazarev",
+      "Muhammad Sadiq",
+      "Hui Tang",
+      "Alisher Shakhobiddinov",
+      "Aihua Zhang",
+      "Kuanishbay Sadatdiynov",
+      "Ernazar Reypnazarov",
+      "Nurshod Akhmedov"
+    ],
+    "venue": "Sensors",
+    "year": 2026,
+    "tags": [
+      "Vehicular Networks",
+      "Wireless Communications"
+    ],
+    "link": "https://doi.org/10.3390/s26206476",
+    "featured": false,
+    "note": ""
+  },
+  {
+    "id": "priority-ep-aloha",
+    "title": "Priority-Aware EP-ALOHA and Predictive Radio Resource Allocation for Heterogeneous M2M Devices in 5G Networks",
+    "authors": [
+      "Ulugbek Amirsaidov",
+      "Ernazar Reypnazarov",
+      "Gozzal Eshniyazova",
+      "Kuanishbay Sadatdiynov",
+      "Chen Lu",
+      "Yunsheng Zhang",
+      "Muhammad Sadiq"
+    ],
+    "venue": "Journal of Sensor and Actuator Networks",
+    "year": 2026,
+    "tags": [
+      "5G",
+      "Machine Learning"
+    ],
+    "link": "https://doi.org/10.3390/jsan15040068",
+    "featured": false,
+    "note": ""
+  },
+  {
+    "id": "adaptive-reportinterval",
+    "title": "Five-Level Adaptive ReportInterval Selection Using a Hysteresis Mechanism for Low-Mobility Devices in 5G NR Networks",
+    "authors": [
+      "Dilmurod Davronbekov",
+      "Nurmukhamed Shaudenbaev",
+      "Muhammad Sadiq",
+      "Cheng Wen",
+      "Hua Zheng",
+      "Kuanishbay Sadatdiynov"
+    ],
+    "venue": "Telecom",
+    "year": 2026,
+    "tags": [
+      "5G",
+      "IoT"
+    ],
+    "link": "https://doi.org/10.3390/telecom7040099",
+    "featured": false,
+    "note": ""
+  },
+  {
+    "id": "ai-optoelectronics",
+    "title": "Artificial intelligence and machine learning in optoelectronics and energy storage: From materials design to device applications",
+    "authors": [
+      "Yunsheng Zhang",
+      "Muhammad Sadiq",
+      "Muhammad Moazam Fraz",
+      "Eman Ali Aldhahri",
+      "Abdulwahab Ali Almazroi",
+      "Mariam Iqbal",
+      "Asif Hayat",
+      "Yu Geng",
+      "Ahmed S. Algamdi",
+      "Amber Noreen",
+      "Aiman Fatima",
+      "Junwei Liang",
+      "Hamid Ali"
+    ],
+    "venue": "Sustainable Materials and Technologies",
+    "year": 2026,
+    "tags": [
+      "Artificial Intelligence",
+      "Energy Storage"
+    ],
+    "link": "https://doi.org/10.1016/j.susmat.2026.e01949",
+    "featured": false,
+    "note": ""
+  },
+  {
+    "id": "occlusion-low-rank-fer",
+    "title": "Occlusion-aware low-rank learning framework for facial expression recognition",
+    "authors": [
+      "Yanzhong Wang",
+      "Daming Shi",
+      "Muhammad Sadiq"
+    ],
+    "venue": "Computer Vision and Image Understanding",
+    "year": 2026,
+    "tags": [
+      "Computer Vision",
+      "Facial Analysis"
+    ],
+    "link": "https://doi.org/10.1016/j.cviu.2026.104820",
+    "featured": false,
+    "note": ""
+  },
+  {
+    "id": "ai-blockchain-healthcare",
+    "title": "AI-driven blockchain technology in smart healthcare system: Opportunities, challenges and future implications",
+    "authors": [
+      "Yunsheng Zhang",
+      "Syed Muhammad Mohsin",
+      "Hana Mujlid",
+      "Muhammad Sadiq",
+      "Syed Muhammad Abrar Akber",
+      "Sheraz Aslam",
+      "Junwei Liang"
+    ],
+    "venue": "Computer Science Review",
+    "year": 2026,
+    "tags": [
+      "Blockchain",
+      "Healthcare AI"
+    ],
+    "link": "https://doi.org/10.1016/j.cosrev.2026.100909",
+    "featured": false,
+    "note": ""
+  },
+  {
+    "id": "cad-net",
+    "title": "A context-aware dropout-based occlusion-adaptive network for robust facial landmark and emotion detection",
+    "authors": [
+      "Muhammad Sadiq",
+      "Yunsheng Zhang",
+      "Yu Zhou",
+      "Mohammad Sultan Mahmud",
+      "Muhammad Azhar",
+      "Muhammad Hanif Durad",
+      "Junwei Liang"
+    ],
+    "venue": "Journal of King Saud University Computer and Information Sciences",
+    "year": 2026,
+    "tags": [
+      "Computer Vision",
+      "Facial Analysis"
+    ],
+    "link": "https://doi.org/10.1007/s44443-026-00705-7",
+    "featured": false,
+    "note": ""
+  },
+  {
+    "id": "adodn",
+    "title": "ADODN: Attentive Dropout-Based Occlusion-Aware Deep Network for Facial Landmark Detection",
+    "authors": [
+      "Muhammad Sadiq",
+      "Junhao Wu",
+      "Yu Geng",
+      "Mohammad Sultan Mahmud",
+      "Amar Khelloufi",
+      "Hua Zheng",
+      "Yunsheng Zhang",
+      "Junwei Liang"
+    ],
+    "venue": "IEEE Access",
+    "year": 2026,
+    "tags": [
+      "Computer Vision",
+      "Facial Analysis"
+    ],
+    "link": "https://doi.org/10.1109/ACCESS.2026.3681267",
+    "featured": false,
+    "note": ""
+  },
+  {
+    "id": "casr-siot",
+    "title": "A Context-Aware Service Recommendation System for the Social Internet of Things",
+    "authors": [
+      "Amar Khelloufi",
+      "Huansheng Ning",
+      "Guan Mingxiang",
+      "Muhammad Sadiq",
+      "Sahraoui Dhelim"
+    ],
+    "venue": "IEEE Journal of Selected Areas in Sensors",
+    "year": 2026,
+    "tags": [
+      "IoT",
+      "Recommender Systems"
+    ],
+    "link": "https://doi.org/10.1109/JSAS.2026.3666177",
+    "featured": false,
+    "note": ""
+  },
+  {
+    "id": "cmp-materials",
+    "title": "Novel advancements in synthesis, modulation, and potential applications of conjugated microporous polymer-based materials",
+    "authors": [
+      "Hamid Ali",
+      "Obaid Iqbal",
+      "Muhammad Sadiq",
+      "Yumeng Cheng",
+      "Xiao Yan",
+      "Basem Al Alwan",
+      "Atef El Jery",
+      "Hameed ur Rahman",
+      "Yongteng Qian",
+      "Asif Hayat",
+      "Dewu Yue",
+      "Zeeshan Ajmal"
+    ],
+    "venue": "Nano Materials Science",
+    "year": 2026,
+    "tags": [
+      "Materials Science"
+    ],
+    "link": "https://doi.org/10.1016/j.nanoms.2024.08.008",
+    "featured": false,
+    "note": "Published online March 2025; February 2026 journal issue"
   }
 ]
